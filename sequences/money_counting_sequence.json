@@ -1,0 +1,10 @@
+{
+  "clip_type": "money_counting",
+  "duration": 7,
+  "style": "cinematic",
+  "assets": [
+    "money",
+    "hand"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/money_counting_7s.mp4"
+}

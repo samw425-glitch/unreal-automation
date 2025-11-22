@@ -1,0 +1,10 @@
+{
+  "clip_type": "digital_rain",
+  "duration": 8,
+  "style": "cyberpunk",
+  "assets": [
+    "code",
+    "glow"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/digital_rain_8s.mp4"
+}

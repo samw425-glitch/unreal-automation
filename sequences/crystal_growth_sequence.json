@@ -1,0 +1,10 @@
+{
+  "clip_type": "crystal_growth",
+  "duration": 12,
+  "style": "magical",
+  "assets": [
+    "crystal",
+    "light"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/crystal_growth_12s.mp4"
+}

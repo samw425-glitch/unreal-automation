@@ -1,0 +1,10 @@
+{
+  "clip_type": "liquid_metal",
+  "duration": 9,
+  "style": "scifi",
+  "assets": [
+    "metal",
+    "fluid"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/liquid_metal_9s.mp4"
+}

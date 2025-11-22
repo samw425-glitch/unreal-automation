@@ -1,0 +1,10 @@
+{
+  "clip_type": "smoke_trails",
+  "duration": 6,
+  "style": "abstract",
+  "assets": [
+    "smoke",
+    "emitter"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/smoke_trails_6s.mp4"
+}

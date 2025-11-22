@@ -1,0 +1,10 @@
+{
+  "clip_type": "coin_waterfall",
+  "duration": 10,
+  "style": "fantasy",
+  "assets": [
+    "coins",
+    "particles"
+  ],
+  "output_path": "/home/affiliate/hydra/unreal_automation/outputs/coin_waterfall_10s.mp4"
+}
